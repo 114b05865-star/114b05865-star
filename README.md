@@ -1,4 +1,9 @@
 ## Hi there 👋
+- 🔭 I’m currently working on my own future
+- 🌱 I’m currently learning Department of Aviation and Maritime Transportation Management, Chang Jung Christian University
+- 🤔 I’m looking for help with study
+- 💬 Ask me about height
+
 
 <!--
 **114b05865-star/114b05865-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
